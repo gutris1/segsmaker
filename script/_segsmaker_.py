@@ -83,8 +83,8 @@ UID = {
     },
 
     'ReForge-old': {
-        'repo': '-b main-old https://github.com/Panchovix/stable-diffusion-webui-reForge ReForge-old',
-        'branch': 'main-old',
+        'repo': '-b main-pre-newbackend https://github.com/Panchovix/stable-diffusion-webui-reForge ReForge-old',
+        'branch': 'main-pre-newbackend',
 
         'py': PY['D'],
 
